@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane fx:id="rootPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.ControllerIntro">
+   <children>
+      <AnchorPane layoutY="14.0" prefHeight="400.0" prefWidth="600.0">
+         <children>
+            <ImageView fx:id="backgroundImage" fitHeight="315.0" fitWidth="354.0" layoutX="127.0" layoutY="6.0" pickOnBounds="true" preserveRatio="true" scaleX="1.75" scaleY="1.5">
+               <image>
+                  <Image url="@../../rsrc/images/background.jpg" />
+               </image>
+            </ImageView>
+
+            <Label alignment="CENTER" contentDisplay="TOP" layoutX="134.0" layoutY="15.0" prefHeight="71.0" prefWidth="331.0" style="-fx-background-color: purple; -fx-border-color: black;" text="Jeu du pendu" textFill="WHITE" />
+
+            <StackPane layoutX="200.0" layoutY="200.0" prefHeight="52.0" prefWidth="200.0">
+               <children>
+                  <VBox alignment="CENTER" spacing="0">
+                     <children>
+                        <Button fx:id="myButton" alignment="CENTER" maxHeight="Infinity" maxWidth="Infinity" mnemonicParsing="false" onAction="#handleCommencerClick" style="-fx-background-color: purple; -fx-border-color: black;" text="Commencer" textFill="WHITE" />
+
+                        <Button fx:id="quitterPartiebutton" alignment="CENTER" maxHeight="Infinity" maxWidth="Infinity" mnemonicParsing="false" onAction="#handleQuitterClick" style="-fx-background-color: purple; -fx-border-color: black;" text="Quitter" textFill="WHITE" />
+                     </children>
+                  </VBox>
+
+                  <ImageView fitHeight="28.0" fitWidth="24.0" pickOnBounds="true" preserveRatio="true" StackPane.alignment="TOP_RIGHT">
+                     <image>
+                        <Image url="@../../rsrc/images/boutton_commencer.png" />
+                     </image>
+                  </ImageView>
+
+                  <ImageView  fitHeight="22.0" fitWidth="32.0" pickOnBounds="true" preserveRatio="true" StackPane.alignment="BOTTOM_RIGHT" >
+                     <image>
+                        <Image url="@../../rsrc/images/btnQuitter.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </StackPane>
+
+            <ImageView fx:id="parametresImage" fitHeight="41.0" fitWidth="75.0" onMouseClicked="#handleParametresClick" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../rsrc/images/parametres.png" />
+               </image>
+            </ImageView>
+
+            <ImageView fx:id="aideImage" fitHeight="41.0" fitWidth="41.0" layoutX="41.0" onMouseClicked="#handleAideClick" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../rsrc/images/aide.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<StackPane fx:id="rootPane" prefHeight="450" prefWidth="450" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.ControllerVictoire">
+    <children>
+        <ImageView fitHeight="450" fitWidth="450">
+            <image>
+                <Image url="@../../rsrc/images/victoire.png" />
+            </image>
+        </ImageView>
+        <VBox alignment="CENTER" prefWidth="350" spacing="10" style="-fx-background-color: rgba(255, 255, 255, 0.7); -fx-padding: 20;">
+            <children>
+                <Label style="-fx-font-size: 16; -fx-font-weight: bold;" text="FÉLICITATION, TU AS GAGNÉ ! 🎉" textFill="#1aa821" />
+                <Label text="SOUHAITES-TU REJOUER ?">
+                    <font>
+                        <Font name="System Bold Italic" size="18.0" />
+                    </font>
+                </Label>
+                <Label text="SOUHAITES-TU CHANGER LE NIVEAU DE DIFFICULTÉ ? 😈">
+                    <font>
+                        <Font size="11.0" />
+                    </font>
+                </Label>
+                <Label text="C'EST PEUT-ÊTRE TROP FACILE POUR TOI 😏" />
+                <HBox alignment="CENTER" prefHeight="49.0" prefWidth="358.0" spacing="20">
+                    <children>
+                        <HBox prefHeight="100.0" prefWidth="200.0">
+                            <children>
+                                <ImageView fx:id="rejouer" fitHeight="40" fitWidth="40.0" onMouseClicked="#rejouer" pickOnBounds="true" preserveRatio="true">
+                                    <image>
+                                        <Image url="@../../rsrc/images/btnCommencer.png" />
+                                    </image>
+                                </ImageView>
+                            </children>
+                        </HBox>
+                        <HBox alignment="TOP_RIGHT" prefHeight="49.0" prefWidth="105.0">
+                            <children>
+                                <ImageView fx:id="quitterButton" fitHeight="40" fitWidth="40" pickOnBounds="true" preserveRatio="true" onMouseClicked="#quitterApplication">
+                                    <image>
+                                        <Image url="@../../rsrc/images/btnQuitter.png" />
+                                    </image>
+                                </ImageView>
+                            </children>
+                        </HBox>
+                    </children>
+                </HBox>
+            </children>
+        </VBox>
+    </children>
+</StackPane>

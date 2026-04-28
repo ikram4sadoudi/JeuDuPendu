@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="rootPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.ControllerAssistance">
+   <children>
+      <AnchorPane layoutX="-1.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1000.0" style="-fx-background-color: lightgray;">
+         <children>
+            <HBox layoutX="14.0" layoutY="125.0" prefHeight="411.0" prefWidth="965.0" style="-fx-background-color: white;" />
+            <HBox layoutX="8.0" layoutY="14.0" prefHeight="100.0" prefWidth="977.0" style="-fx-background-color: blue;">
+               <children>
+                  <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="84.0" prefWidth="732.0" text="ASSISTANCE" textFill="WHITE">
+                     <font>
+                        <Font name="ArcadeClassic" size="37.0" />
+                     </font>
+                  </Label>
+                  <Button fx:id="quitterButton" alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onAction="#handleQuitterClick" prefHeight="58.0" prefWidth="225.0" text="QUITTER">
+                     <HBox.margin>
+                        <Insets left="10.0" right="20.0" top="15.0" />
+                     </HBox.margin>
+                     <font>
+                        <Font name="ArcadeClassic" size="19.0" />
+                     </font>
+                  </Button>
+               </children>
+            </HBox>
+            <ImageView fx:id="Goback" fitHeight="32.0" fitWidth="47.0" layoutX="942.0" layoutY="548.0" onMouseClicked="#handleGoback" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../rsrc/images/l,knalrkùzbrtz.PNG" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="120.0" fitWidth="145.0" layoutX="35.0" layoutY="300.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../rsrc/images/lk%20dnslbfndab;bmlfkda.PNG" />
+               </image>
+            </ImageView>
+            <ImageView fitHeight="120.0" fitWidth="126.0" layoutX="37.0" layoutY="146.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../rsrc/images/kl,kvdavlùfbkva.PNG" />
+               </image>
+            </ImageView>
+            <Label layoutX="264.0" layoutY="152.0" prefHeight="107.0" prefWidth="309.0" text="+33 1 23 45 67 89">
+               <font>
+                  <Font size="32.0" />
+               </font>
+            </Label>
+           <Label fx:id="lienLabel" layoutX="309.0" layoutY="331.0" prefHeight="58.0" prefWidth="361.0"
+       text="PAR COURRIER" style="-fx-text-fill: blue; -fx-underline: true; -fx-cursor: hand;">
+    <font>
+                  <Font size="18.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

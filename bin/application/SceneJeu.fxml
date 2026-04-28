@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<StackPane prefHeight="600.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <ImageView fitHeight="600.0" fitWidth="1000.0" opacity="0.46" pickOnBounds="true">
+         <image>
+            <Image url="@../../rsrc/images/background.jpg" />
+         </image>
+      </ImageView>
+      <VBox alignment="TOP_CENTER" prefWidth="600.0" spacing="10.0">
+         <children>
+            <Label prefHeight="20.0" prefWidth="190.0" style="-fx-background-color: purple; -fx-border-color: black;" text="JEU DU PENDU" textFill="WHITE">
+               <font>
+                  <Font name="ArcadeClassic" size="28.0" />
+               </font>
+            </Label>
+
+            <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="30.0">
+               <children>
+                  <HBox fx:id="ViesContainer" prefHeight="100.0" prefWidth="200.0" spacing="5.0">
+                     <children>
+                        <VBox prefHeight="200.0" prefWidth="100.0">
+                           <children>
+                              <Label prefHeight="32.0" prefWidth="189.0" style="-fx-background-color: BLACK;" text="Vie Restantes" textAlignment="CENTER" textFill="#dd1f1f">
+   								 <font>
+        							<Font name="System Bold" size="13.0" />
+   								 </font>
+							  </Label>
+
+                              <HBox fx:id="viesContainer" prefHeight="100.0" prefWidth="200.0">
+                                 <children>
+                                    <ImageView fitHeight="56.0" fitWidth="53.0" pickOnBounds="true" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../../rsrc/images/coeur.png" />
+                                       </image>
+                                    </ImageView>
+                                    <ImageView fitHeight="39.0" fitWidth="38.0" pickOnBounds="true" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../../rsrc/images/coeur.png" />
+                                       </image>
+                                    </ImageView>
+                                    <ImageView fitHeight="27.0" fitWidth="31.0" pickOnBounds="true" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../../rsrc/images/coeur.png" />
+                                       </image>
+                                    </ImageView>
+                                    <ImageView fitHeight="19.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true">
+                                       <image>
+                                          <Image url="@../../rsrc/images/coeur.png" />
+                                       </image>
+                                    </ImageView>
+                                 </children>
+                              </HBox>
+                           </children>
+                        </VBox>
+                     </children>
+                  </HBox>
+                  <ImageView fx:id="imagePendu" fitHeight="117.0" fitWidth="97.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../rsrc/images/Pendu1.png" />
+                     </image>
+                  </ImageView>
+               </children>
+            </HBox>
+            <Label fx:id="motMystereLabel" alignment="CENTER" style="-fx-font-family: 'ArcadeClassic'; -fx-font-size: 28px; -fx-font-weight: bold; -fx-background-color: purple; -fx-border-color: white; -fx-padding: 10;" text="_ _ _ _ _ _ _" textFill="WHITE">
+			</Label>
+
+            <StackPane prefHeight="150.0" prefWidth="200.0">
+               <children>
+            <GridPane fx:id="lettresContainer" alignment="CENTER" hgap="8.0" prefWidth="600.0" vgap="10.0">
+                <padding>
+                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                </padding>
+                <columnConstraints>
+                    <ColumnConstraints prefWidth="50.0" />
+                    <ColumnConstraints prefWidth="50.0" />
+                    <ColumnConstraints prefWidth="50.0" />
+                    <ColumnConstraints prefWidth="50.0" />
+                    <ColumnConstraints prefWidth="50.0" />
+                    <ColumnConstraints prefWidth="50.0" />
+                    <ColumnConstraints prefWidth="50.0" />
+                    <ColumnConstraints prefWidth="50.0" />
+                    <ColumnConstraints prefWidth="50.0" />
+                </columnConstraints>
+                <rowConstraints>
+                    <RowConstraints prefHeight="40.0" />
+                    <RowConstraints prefHeight="40.0" />
+                    <RowConstraints prefHeight="40.0" />
+                </rowConstraints>
+            </GridPane>
+               </children>
+            </StackPane>
+         </children>
+         <padding>
+            <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+         </padding>
+      </VBox>
+   </children>
+</StackPane>

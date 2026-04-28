@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="rootPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1000.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.ControllerParametrePrincipale">
+   <children>
+      <AnchorPane layoutY="-1.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="1000.0" style="-fx-background-color: lightgray;">
+         <children>
+            <HBox layoutX="14.0" layoutY="122.0" prefHeight="427.0" prefWidth="972.0" style="-fx-background-color: white;" />
+            <HBox layoutX="8.0" layoutY="6.0" prefHeight="108.0" prefWidth="988.0" style="-fx-background-color: blue;">
+               <children>
+                  <Label alignment="CENTER" contentDisplay="CENTER" prefHeight="84.0" prefWidth="677.0" text="Parametres" textFill="WHITE">
+                     <font>
+                        <Font size="28.0" />
+                     </font></Label>
+                  <Button fx:id="quitterButton" alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onAction="#handleQuitterClick" prefHeight="58.0" prefWidth="225.0" text="QUITTER">
+                     <HBox.margin>
+                        <Insets left="10.0" right="20.0" top="15.0" />
+                     </HBox.margin>
+                  </Button>
+               </children>
+            </HBox>
+            <ImageView fx:id="vie" fitHeight="84.0" fitWidth="89.0" layoutX="47.0" layoutY="332.0" onMouseClicked="#handlevieClick" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../rsrc/images/coeur.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="difficulte" fitHeight="84.0" fitWidth="89.0" layoutX="48.0" layoutY="237.0" onMouseClicked="#handleDifficulteClick" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../rsrc/images/ModifierNiveau%20-%20Copie%20-%20Copie.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="langue" fitHeight="84.0" fitWidth="86.0" layoutX="48.0" layoutY="131.0" onMouseClicked="#handleLangueClick" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../rsrc/images/ModifieLangue%20-%20Copie%20(2)%20-%20Copie.png" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="Police" fitHeight="77.0" fitWidth="99.0" layoutX="47.0" layoutY="438.0" onMouseClicked="#handlepoliceClick" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../rsrc/images/Capture.PNG" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="save" fitHeight="35.0" fitWidth="47.0" layoutX="892.0" layoutY="561.0" onMouseClicked="#handleSaveClick" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../rsrc/images/klvnmbnjlbqf.PNG" />
+               </image>
+            </ImageView>
+            <ImageView fx:id="Goback" fitHeight="32.0" fitWidth="47.0" layoutX="939.0" layoutY="561.0" onMouseClicked="#handleQuitterClick" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../rsrc/images/l,knalrkùzbrtz.PNG" />
+               </image>
+            </ImageView>
+            <Label layoutX="235.0" layoutY="148.0" prefHeight="43.0" prefWidth="530.0" text="MODIFIER LA LANGUE" wrapText="true" />
+            <Label layoutX="235.0" layoutY="245.0" prefHeight="43.0" prefWidth="457.0" text="MODIFIER LA DIFFICULTE" wrapText="true" />
+            <Label layoutX="235.0" layoutY="349.0" prefHeight="32.0" prefWidth="483.0" text="CHOISSISEZ VOTRE STYLE DE VIE" wrapText="true" />
+            <Label layoutX="228.0" layoutY="443.0" prefHeight="42.0" prefWidth="543.0" text="CHOISSISEZ LA TAILLE DE LA POLICE" wrapText="true" />
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
